@@ -1,0 +1,18 @@
+{
+  "name": "TarihPusula — KPSS & YKS Tarih Akıllı Tekrar & Dijital Atlas",
+  "short_name": "TarihPusula",
+  "description": "KPSS ve YKS (TYT–AYT) Tarih adayları için sürükle-bırak kronoloji oyunu, Padişah–Islahat eşleştirme, ÖSYM çeldirici testleri ve interaktif Dijital Tarih Atlası.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FDFCF9",
+  "theme_color": "#0F172A",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
